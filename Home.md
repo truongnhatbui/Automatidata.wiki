@@ -47,3 +47,15 @@ Filter down to consider the most relevant variables for running regression, stat
 # Tableau visualization
 
 [Tableau visualization](https://public.tableau.com/app/profile/grow.with.google/viz/TLCtotaldistanceandtotalamountin2017/Sheet1)
+
+# Data Dictionary 
+
+This project uses a dataset called 2017_Yellow_Taxi_Trip_Data.csv. It data gathered by the New York City Taxi & Limousine Commission and published by the city of New York as part of their NYC Open Data program. In order to improve the learning experience and shorten runtimes, a sample was drawn from the 113 million rows in the 2017 Yellow Taxi Trip Data table.
+
+The dataset contains:
+
+408,294 rows – each row represents a different trip
+
+18 columns
+
+Refer to [NYC Open Data](https://data.cityofnewyork.us/Transportation/2017-Yellow-Taxi-Trip-Data/biws-g3hs) for more information related to this dataset.
